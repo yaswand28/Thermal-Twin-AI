@@ -1,16 +1,83 @@
-# React + Vite
+# Thermal Twin AI
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Thermal Twin AI is an intelligent thermal simulation platform that visualizes room environments in 3D, estimates temperature changes, and analyzes energy consumption and electricity costs to support smarter, energy-efficient decisions.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Interactive 3D Room Visualization** — Explore a virtual room environment.
+- **Thermal Simulation** — Visualize room temperature information and simulation results.
+- **Energy Insights** — Estimate energy consumption and electricity costs.
+- **Energy Cost Estimator** — Calculate estimated electricity expenses based on appliance power, usage hours, and electricity rates.
+- **AWS Lambda Backend API** — Supports backend requests for thermal simulation.
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- Vite
+- JavaScript
+- Three.js
+- React Three Fiber
+- AWS Lambda
 
-## Expanding the Oxlint configuration
+## Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+### Prerequisites
+
+- Node.js
+- npm
+
+### Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/yaswand28/Thermal-Twin-AI.git
+cd Thermal-Twin-AI
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Open the local URL shown in your terminal to access the application.
+
+## Project Structure
+
+```text
+Thermal-Twin-AI/
+├── backend/
+│   └── index.mjs
+├── public/
+├── src/
+│   ├── assets/
+│   ├── App.css
+│   ├── App.jsx
+│   ├── EnergyCostEstimator.jsx
+│   ├── index.css
+│   └── main.jsx
+├── index.html
+├── package.json
+└── vite.config.js
+```
+
+## Project Goal
+
+Thermal Twin AI aims to help users understand room thermal conditions and energy usage through interactive 3D visualization and simulation-based insights.
+
+## Future Improvements
+
+- More accurate thermal predictions using real-world sensor data.
+- Enhanced energy optimization recommendations.
+- Integration with additional environmental data sources.
+
+## License
+
+No license has been specified yet.
